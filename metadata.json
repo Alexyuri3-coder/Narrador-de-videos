@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of Narrador AI Pro",
+  "description": "Uma plataforma avançada para gerar narrações profissionais automáticas para seus vídeos usando Inteligência Artificial multimodal.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
